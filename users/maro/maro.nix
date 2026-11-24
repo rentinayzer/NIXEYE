@@ -28,6 +28,7 @@
       llvmPackages_23.lld
       gdb
       telegram-desktop
+      udisks2
     ];
   };
 
