@@ -22,7 +22,7 @@
 
     steam = { 
       enable = true; 
-      package = pkgs.steamWithMillenium;
+      package = pkgs.steamWithMillennium;
     };
 
     throne = { 
