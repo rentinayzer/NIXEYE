@@ -3,7 +3,6 @@
   pkgs,
   ...
 }:{
-  nixpkgs.overlays = [ inputs.millennium.overlays.default ];
 
   programs = {
     firefox = { enable = true; };
@@ -23,7 +22,7 @@
 
     steam = { 
       enable = true; 
-      package = pkgs.millennium-steam;
+      package = pkgs.steamWithMillenium;
     };
 
     throne = { 
